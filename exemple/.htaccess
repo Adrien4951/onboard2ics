@@ -1,0 +1,12 @@
+# À copier dans le dossier web qui contient le .ics (ex. public_html/edt/.htaccess)
+
+# Sert le fichier avec le bon type pour les applications Calendrier
+AddType text/calendar .ics
+
+# Empêche d'afficher la liste des fichiers du dossier (sinon le nom secret du .ics serait visible)
+Options -Indexes
+
+# Évite que les moteurs de recherche indexent le calendrier
+<IfModule mod_headers.c>
+    Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>

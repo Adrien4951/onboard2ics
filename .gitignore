@@ -1,0 +1,11 @@
+# Identifiants personnels : ne jamais publier
+config.php
+
+# Pages OnBoard sauvegardées par --debug (contiennent des données personnelles)
+debug/
+
+# Fichiers générés
+*.ics
+*.ics.tmp
+cron.log
+*.log
